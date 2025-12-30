@@ -1,0 +1,6 @@
+<!-- articleList.ejs -->
+<%- include("partials/navbar") %>
+<% articles.forEach(a => { %>
+  <h2><%= a.title %></h2>
+  <p><%= a.content %></p>
+<% }) %>
